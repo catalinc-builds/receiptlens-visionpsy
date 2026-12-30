@@ -1,0 +1,146 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r08_faded.png",
+  "status": "ACCEPTED",
+  "chosen_answer": "pass 2",
+  "record": {
+    "merchant": "BOLT & BOARD HARDWARE",
+    "date": "2026-04-09",
+    "items": [
+      {
+        "name": "Masking tape",
+        "qty": 1,
+        "total": 2.35
+      },
+      {
+        "name": "Wood screws",
+        "qty": 2,
+        "total": 9.98
+      },
+      {
+        "name": "Sandpaper P120",
+        "qty": 2,
+        "total": 2.4
+      },
+      {
+        "name": "LED bulb E27 9W",
+        "qty": 1,
+        "total": 3.49
+      },
+      {
+        "name": "Wall plugs",
+        "qty": 2,
+        "total": 5.6
+      }
+    ],
+    "subtotal": 23.82,
+    "discount": null,
+    "tax": 2.38,
+    "total": 26.2,
+    "normalizations": []
+  },
+  "problems": [],
+  "corrections": [
+    "first answer failed the arithmetic/completeness checks; used the enhanced re-read"
+  ],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"BOLT & BOARD HARDWARE\",\n    \"date\": \"2026-04-09\",\n    \"items\": [\n        {\n            \"name\": \"Masking tape\",\n            \"qty\": 1,\n            \"total\": \"2.35\"\n        },\n        {\n            \"name\": \"2 x Wood screws 4x40 50pk\",\n            \"qty\": 2,\n            \"total\": \"9.98\"\n        },\n        {\n            \"name\": \"2 x Sandpaper P120\",\n            \"qty\": 2,\n            \"total\": \"4.80\"\n        },\n        {\n            \"name\": \"LED bulb E27 9W\",\n            \"qty\": 1,\n            \"total\": \"3.49\"\n        },\n        {\n            \"name\": \"2 x Wall plugs 100pk\",\n            \"qty\": 2,\n            \"total\": \"5.60\"\n        }\n    ],\n    \"subtotal\": \"23.82\",\n    \"discount\": null,\n    \"tax\": \"2.38\",\n    \"total\": \"26.20\"\n}",
+      "seconds": 80.43,
+      "parsed": {
+        "merchant": "BOLT & BOARD HARDWARE",
+        "date": "2026-04-09",
+        "items": [
+          {
+            "name": "Masking tape",
+            "qty": 1,
+            "total": 2.35
+          },
+          {
+            "name": "Wood screws 4x40 50pk",
+            "qty": 2,
+            "total": 9.98
+          },
+          {
+            "name": "Sandpaper P120",
+            "qty": 2,
+            "total": 4.8
+          },
+          {
+            "name": "LED bulb E27 9W",
+            "qty": 1,
+            "total": 3.49
+          },
+          {
+            "name": "Wall plugs 100pk",
+            "qty": 2,
+            "total": 5.6
+          }
+        ],
+        "subtotal": 23.82,
+        "discount": null,
+        "tax": 2.38,
+        "total": 26.2,
+        "normalizations": []
+      },
+      "problems": [
+        "line items sum to 26.22 but subtotal reads 23.82"
+      ]
+    },
+    {
+      "step": "2-reread-enhanced",
+      "prompt": "This is an enhanced copy of a receipt photo. Read it carefully line by line. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if a value is not visible or cut off). qty is the number of units bought, not a size printed in the product name. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"BOLT & BOARD HARDWARE\",\n    \"date\": \"2026-04-09\",\n    \"items\": [\n        {\n            \"name\": \"Masking tape\",\n            \"qty\": 1,\n            \"total\": \"2.35\"\n        },\n        {\n            \"name\": \"Wood screws\",\n            \"qty\": 2,\n            \"total\": \"9.98\"\n        },\n        {\n            \"name\": \"Sandpaper P120\",\n            \"qty\": 2,\n            \"total\": \"2.40\"\n        },\n        {\n            \"name\": \"LED bulb E27 9W\",\n            \"qty\": 1,\n            \"total\": \"3.49\"\n        },\n        {\n            \"name\": \"Wall plugs\",\n            \"qty\": 2,\n            \"total\": \"5.60\"\n        }\n    ],\n    \"subtotal\": \"23.82\",\n    \"discount\": null,\n    \"tax\": \"2.38\",\n    \"total\": \"26.20\"\n}",
+      "seconds": 83.73,
+      "parsed": {
+        "merchant": "BOLT & BOARD HARDWARE",
+        "date": "2026-04-09",
+        "items": [
+          {
+            "name": "Masking tape",
+            "qty": 1,
+            "total": 2.35
+          },
+          {
+            "name": "Wood screws",
+            "qty": 2,
+            "total": 9.98
+          },
+          {
+            "name": "Sandpaper P120",
+            "qty": 2,
+            "total": 2.4
+          },
+          {
+            "name": "LED bulb E27 9W",
+            "qty": 1,
+            "total": 3.49
+          },
+          {
+            "name": "Wall plugs",
+            "qty": 2,
+            "total": 5.6
+          }
+        ],
+        "subtotal": 23.82,
+        "discount": null,
+        "tax": 2.38,
+        "total": 26.2,
+        "normalizations": []
+      },
+      "problems": []
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 9.54,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 173.7
+}

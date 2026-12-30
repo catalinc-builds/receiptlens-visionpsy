@@ -1,0 +1,99 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r11_lowres.png",
+  "status": "ACCEPTED",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "WELLSPRING PHARMACY",
+    "date": "2026-10-14",
+    "items": [
+      {
+        "name": "Plasters",
+        "qty": 2,
+        "total": 4.98
+      },
+      {
+        "name": "Toothpaste",
+        "qty": 2,
+        "total": 2.15
+      },
+      {
+        "name": "Tissues",
+        "qty": 2,
+        "total": 3.78
+      },
+      {
+        "name": "Hand cream",
+        "qty": 3,
+        "total": 11.25
+      },
+      {
+        "name": "Saline spray",
+        "qty": 1,
+        "total": 4.6
+      }
+    ],
+    "subtotal": 26.76,
+    "discount": null,
+    "tax": 2.14,
+    "total": 28.9,
+    "normalizations": []
+  },
+  "problems": [],
+  "corrections": [],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"WELLSPRING PHARMACY\",\n    \"date\": \"2026-10-14\",\n    \"items\": [\n        {\n            \"name\": \"Plasters\",\n            \"qty\": 2,\n            \"total\": \"4.98\"\n        },\n        {\n            \"name\": \"Toothpaste\",\n            \"qty\": 2,\n            \"total\": \"2.15\"\n        },\n        {\n            \"name\": \"Tissues\",\n            \"qty\": 2,\n            \"total\": \"3.78\"\n        },\n        {\n            \"name\": \"Hand cream\",\n            \"qty\": 3,\n            \"total\": \"11.25\"\n        },\n        {\n            \"name\": \"Saline spray\",\n            \"qty\": 1,\n            \"total\": \"4.60\"\n        }\n    ],\n    \"subtotal\": \"26.76\",\n    \"discount\": null,\n    \"tax\": \"2.14\",\n    \"total\": \"28.90\"\n}",
+      "seconds": 87.5,
+      "parsed": {
+        "merchant": "WELLSPRING PHARMACY",
+        "date": "2026-10-14",
+        "items": [
+          {
+            "name": "Plasters",
+            "qty": 2,
+            "total": 4.98
+          },
+          {
+            "name": "Toothpaste",
+            "qty": 2,
+            "total": 2.15
+          },
+          {
+            "name": "Tissues",
+            "qty": 2,
+            "total": 3.78
+          },
+          {
+            "name": "Hand cream",
+            "qty": 3,
+            "total": 11.25
+          },
+          {
+            "name": "Saline spray",
+            "qty": 1,
+            "total": 4.6
+          }
+        ],
+        "subtotal": 26.76,
+        "discount": null,
+        "tax": 2.14,
+        "total": 28.9,
+        "normalizations": []
+      },
+      "problems": []
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 6.57,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 94.07
+}

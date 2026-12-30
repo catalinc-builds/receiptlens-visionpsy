@@ -1,0 +1,13 @@
+# downloaded / generated locally
+models/
+tools/
+.venv/
+*.log
+!results_run.log
+
+# python
+__pycache__/
+*.pyc
+
+# media kept outside the repo
+*.mp4

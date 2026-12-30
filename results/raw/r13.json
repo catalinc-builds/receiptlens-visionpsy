@@ -1,0 +1,133 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r13_crop_bottom.png",
+  "status": "NEEDS_REVIEW",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "THE DAILY GRIND",
+    "date": "2026-08-01",
+    "items": [
+      {
+        "name": "Blueberry muffin",
+        "qty": 3,
+        "total": 8.7
+      },
+      {
+        "name": "Iced latte",
+        "qty": 1,
+        "total": 3.9
+      },
+      {
+        "name": "Espresso",
+        "qty": 2,
+        "total": 4.4
+      },
+      {
+        "name": "Avocado toast",
+        "qty": 2,
+        "total": 13.6
+      }
+    ],
+    "subtotal": 30.6,
+    "discount": null,
+    "tax": 3.06,
+    "total": null,
+    "normalizations": []
+  },
+  "problems": [
+    "total missing"
+  ],
+  "corrections": [],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"THE DAILY GRIND\",\n    \"date\": \"2026-08-01\",\n    \"items\": [\n        {\n            \"name\": \"Blueberry muffin\",\n            \"qty\": 3,\n            \"total\": \"8.70\"\n        },\n        {\n            \"name\": \"Iced latte\",\n            \"qty\": 1,\n            \"total\": \"3.90\"\n        },\n        {\n            \"name\": \"Espresso\",\n            \"qty\": 2,\n            \"total\": \"4.40\"\n        },\n        {\n            \"name\": \"Avocado toast\",\n            \"qty\": 2,\n            \"total\": \"13.60\"\n        }\n    ],\n    \"subtotal\": \"30.60\",\n    \"discount\": null,\n    \"tax\": \"3.06\",\n    \"total\": null\n}",
+      "seconds": 74.71,
+      "parsed": {
+        "merchant": "THE DAILY GRIND",
+        "date": "2026-08-01",
+        "items": [
+          {
+            "name": "Blueberry muffin",
+            "qty": 3,
+            "total": 8.7
+          },
+          {
+            "name": "Iced latte",
+            "qty": 1,
+            "total": 3.9
+          },
+          {
+            "name": "Espresso",
+            "qty": 2,
+            "total": 4.4
+          },
+          {
+            "name": "Avocado toast",
+            "qty": 2,
+            "total": 13.6
+          }
+        ],
+        "subtotal": 30.6,
+        "discount": null,
+        "tax": 3.06,
+        "total": null,
+        "normalizations": []
+      },
+      "problems": [
+        "total missing"
+      ]
+    },
+    {
+      "step": "2-reread-enhanced",
+      "prompt": "This is an enhanced copy of a receipt photo. Read it carefully line by line. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if a value is not visible or cut off). qty is the number of units bought, not a size printed in the product name. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"THE DAILY GRIND\",\n    \"date\": \"2026-08-01\",\n    \"items\": [\n        {\n            \"name\": \"Blueberry muffin\",\n            \"qty\": 3,\n            \"total\": \"8.70\"\n        },\n        {\n            \"name\": \"Iced latte\",\n            \"qty\": 1,\n            \"total\": \"3.90\"\n        },\n        {\n            \"name\": \"Espresso\",\n            \"qty\": 2,\n            \"total\": \"4.40\"\n        },\n        {\n            \"name\": \"Avocado toast\",\n            \"qty\": 2,\n            \"total\": \"13.60\"\n        }\n    ],\n    \"subtotal\": \"30.60\",\n    \"discount\": null,\n    \"tax\": \"3.06\",\n    \"total\": null\n}",
+      "seconds": 64.11,
+      "parsed": {
+        "merchant": "THE DAILY GRIND",
+        "date": "2026-08-01",
+        "items": [
+          {
+            "name": "Blueberry muffin",
+            "qty": 3,
+            "total": 8.7
+          },
+          {
+            "name": "Iced latte",
+            "qty": 1,
+            "total": 3.9
+          },
+          {
+            "name": "Espresso",
+            "qty": 2,
+            "total": 4.4
+          },
+          {
+            "name": "Avocado toast",
+            "qty": 2,
+            "total": 13.6
+          }
+        ],
+        "subtotal": 30.6,
+        "discount": null,
+        "tax": 3.06,
+        "total": null,
+        "normalizations": []
+      },
+      "problems": [
+        "total missing"
+      ]
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 7.22,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 146.04
+}

@@ -1,0 +1,98 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r14_photo.png",
+  "status": "ACCEPTED",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "BOLT & BOARD HARDWARE",
+    "date": "2026-08-15",
+    "items": [
+      {
+        "name": "Wall plugs",
+        "qty": 1,
+        "total": 2.8
+      },
+      {
+        "name": "Sandpaper P120",
+        "qty": 1,
+        "total": 1.2
+      },
+      {
+        "name": "Paint brush",
+        "qty": 1,
+        "total": 3.1
+      },
+      {
+        "name": "Masking tape",
+        "qty": 1,
+        "total": 2.35
+      }
+    ],
+    "subtotal": 9.45,
+    "discount": 0.0,
+    "tax": 0.47,
+    "total": 9.92,
+    "normalizations": [
+      "qty for 'Wall plugs' was '100pk'; assumed 1",
+      "qty for 'Paint brush' was '50mm'; assumed 1"
+    ]
+  },
+  "problems": [],
+  "corrections": [
+    "qty for 'Wall plugs' was '100pk'; assumed 1",
+    "qty for 'Paint brush' was '50mm'; assumed 1"
+  ],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"BOLT & BOARD HARDWARE\",\n    \"date\": \"2026-08-15\",\n    \"items\": [\n        {\"name\": \"Wall plugs\", \"qty\": \"100pk\", \"total\": \"2.80\"},\n        {\"name\": \"Sandpaper P120\", \"qty\": \"1\", \"total\": \"1.20\"},\n        {\"name\": \"Paint brush\", \"qty\": \"50mm\", \"total\": \"3.10\"},\n        {\"name\": \"Masking tape\", \"qty\": \"1\", \"total\": \"2.35\"}\n    ],\n    \"subtotal\": \"9.45\",\n    \"discount\": \"0.00\",\n    \"tax\": \"0.47\",\n    \"total\": \"9.92\"\n}",
+      "seconds": 77.85,
+      "parsed": {
+        "merchant": "BOLT & BOARD HARDWARE",
+        "date": "2026-08-15",
+        "items": [
+          {
+            "name": "Wall plugs",
+            "qty": 1,
+            "total": 2.8
+          },
+          {
+            "name": "Sandpaper P120",
+            "qty": 1,
+            "total": 1.2
+          },
+          {
+            "name": "Paint brush",
+            "qty": 1,
+            "total": 3.1
+          },
+          {
+            "name": "Masking tape",
+            "qty": 1,
+            "total": 2.35
+          }
+        ],
+        "subtotal": 9.45,
+        "discount": 0.0,
+        "tax": 0.47,
+        "total": 9.92,
+        "normalizations": [
+          "qty for 'Wall plugs' was '100pk'; assumed 1",
+          "qty for 'Paint brush' was '50mm'; assumed 1"
+        ]
+      },
+      "problems": []
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 11.42,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 89.27
+}

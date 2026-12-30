@@ -1,0 +1,49 @@
+[model] starting llama-server (VisionPsy2-850M-q8_0.gguf) on 127.0.0.1:8091
+[r01] clean
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r02] clean
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r03] clean
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r04] clean
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r05] clean
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r06] photo
+  pass 1: line items sum to 20.70 but subtotal reads 15.70
+  pass 2 (enhanced re-read): consistent
+  total visible: True -> ACCEPTED
+[r07] rotate
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r08] faded
+  pass 1: line items sum to 26.22 but subtotal reads 23.82
+  pass 2 (enhanced re-read): consistent
+  total visible: True -> ACCEPTED
+[r09] blur
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r10] heavy_blur
+  pass 1: line items sum to 128.50 but subtotal reads 146.00
+  pass 2 (enhanced re-read): line items sum to 31.75 but subtotal reads 45.00
+  total visible: True -> NEEDS_REVIEW
+[r11] lowres
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+[r12] crop_bottom
+  pass 1: total missing
+  pass 2 (enhanced re-read): total missing
+  total visible: False -> NEEDS_REVIEW
+[r13] crop_bottom
+  pass 1: total missing
+  pass 2 (enhanced re-read): total missing
+  total visible: True -> NEEDS_REVIEW
+[r14] photo
+  pass 1: consistent
+  total visible: True -> ACCEPTED
+wrote results/results.json and RESULTS.md

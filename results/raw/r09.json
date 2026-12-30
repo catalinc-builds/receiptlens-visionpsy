@@ -1,0 +1,109 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r09_blur.png",
+  "status": "ACCEPTED",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "CORNER GROCER",
+    "date": "2026-06-09",
+    "items": [
+      {
+        "name": "Rice 1kg",
+        "qty": 1,
+        "total": 1.85
+      },
+      {
+        "name": "Whole milk IL",
+        "qty": 3,
+        "total": 4.35
+      },
+      {
+        "name": "Orange juice IL",
+        "qty": 3,
+        "total": 2.1
+      },
+      {
+        "name": "Sourdough bread",
+        "qty": 3,
+        "total": 6.9
+      },
+      {
+        "name": "Bananas 1kg",
+        "qty": 3,
+        "total": 1.29
+      },
+      {
+        "name": "Pasta 500g",
+        "qty": 3,
+        "total": 2.97
+      }
+    ],
+    "subtotal": 19.46,
+    "discount": null,
+    "tax": 1.95,
+    "total": 21.41,
+    "normalizations": []
+  },
+  "problems": [],
+  "corrections": [],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"CORNER GROCER\",\n    \"date\": \"2026-06-09\",\n    \"items\": [\n        {\n            \"name\": \"Rice 1kg\",\n            \"qty\": 1,\n            \"total\": \"1.85\"\n        },\n        {\n            \"name\": \"3 x Whole milk IL\",\n            \"qty\": 3,\n            \"total\": \"4.35\"\n        },\n        {\n            \"name\": \"Orange juice IL\",\n            \"qty\": 3,\n            \"total\": \"2.10\"\n        },\n        {\n            \"name\": \"Sourdough bread\",\n            \"qty\": 3,\n            \"total\": \"6.90\"\n        },\n        {\n            \"name\": \"Bananas 1kg\",\n            \"qty\": 3,\n            \"total\": \"1.29\"\n        },\n        {\n            \"name\": \"Pasta 500g\",\n            \"qty\": 3,\n            \"total\": \"2.97\"\n        }\n    ],\n    \"subtotal\": \"19.46\",\n    \"discount\": null,\n    \"tax\": \"1.95\",\n    \"total\": \"21.41\"\n}",
+      "seconds": 92.19,
+      "parsed": {
+        "merchant": "CORNER GROCER",
+        "date": "2026-06-09",
+        "items": [
+          {
+            "name": "Rice 1kg",
+            "qty": 1,
+            "total": 1.85
+          },
+          {
+            "name": "Whole milk IL",
+            "qty": 3,
+            "total": 4.35
+          },
+          {
+            "name": "Orange juice IL",
+            "qty": 3,
+            "total": 2.1
+          },
+          {
+            "name": "Sourdough bread",
+            "qty": 3,
+            "total": 6.9
+          },
+          {
+            "name": "Bananas 1kg",
+            "qty": 3,
+            "total": 1.29
+          },
+          {
+            "name": "Pasta 500g",
+            "qty": 3,
+            "total": 2.97
+          }
+        ],
+        "subtotal": 19.46,
+        "discount": null,
+        "tax": 1.95,
+        "total": 21.41,
+        "normalizations": []
+      },
+      "problems": []
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 4.62,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 96.81
+}

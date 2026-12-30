@@ -1,0 +1,176 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r12_crop_bottom.png",
+  "status": "NEEDS_REVIEW",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "FRESHBASKET",
+    "date": "2026-01-19",
+    "items": [
+      {
+        "name": "Free-range eggs 10",
+        "qty": 10,
+        "total": 3.89
+      },
+      {
+        "name": "Bananas 1kg",
+        "qty": 1,
+        "total": 1.29
+      },
+      {
+        "name": "Whole milk 1L",
+        "qty": 1,
+        "total": 1.45
+      },
+      {
+        "name": "Pasta 500g",
+        "qty": 1,
+        "total": 0.99
+      },
+      {
+        "name": "Coffee beans 250g",
+        "qty": 1,
+        "total": 5.2
+      },
+      {
+        "name": "Olive oil 500ml",
+        "qty": 1,
+        "total": 6.49
+      }
+    ],
+    "subtotal": 19.31,
+    "discount": null,
+    "tax": 1.93,
+    "total": null,
+    "normalizations": [
+      "qty for 'Pasta 500g' was '500g'; assumed 1",
+      "qty for 'Coffee beans 250g' was '250g'; assumed 1",
+      "qty for 'Olive oil 500ml' was '500ml'; assumed 1"
+    ]
+  },
+  "problems": [
+    "total missing",
+    "TOTAL line not visible in the image"
+  ],
+  "corrections": [
+    "qty for 'Pasta 500g' was '500g'; assumed 1",
+    "qty for 'Coffee beans 250g' was '250g'; assumed 1",
+    "qty for 'Olive oil 500ml' was '500ml'; assumed 1"
+  ],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"FRESHBASKET\",\n    \"date\": \"2026-01-19\",\n    \"items\": [\n        {\"name\": \"Free-range eggs 10\", \"qty\": \"10\", \"total\": \"3.89\"},\n        {\"name\": \"Bananas 1kg\", \"qty\": \"1\", \"total\": \"1.29\"},\n        {\"name\": \"Whole milk 1L\", \"qty\": \"1\", \"total\": \"1.45\"},\n        {\"name\": \"Pasta 500g\", \"qty\": \"500g\", \"total\": \"0.99\"},\n        {\"name\": \"Coffee beans 250g\", \"qty\": \"250g\", \"total\": \"5.20\"},\n        {\"name\": \"Olive oil 500ml\", \"qty\": \"500ml\", \"total\": \"6.49\"}\n    ],\n    \"subtotal\": \"19.31\",\n    \"discount\": null,\n    \"tax\": \"1.93\",\n    \"total\": null\n}",
+      "seconds": 88.44,
+      "parsed": {
+        "merchant": "FRESHBASKET",
+        "date": "2026-01-19",
+        "items": [
+          {
+            "name": "Free-range eggs 10",
+            "qty": 10,
+            "total": 3.89
+          },
+          {
+            "name": "Bananas 1kg",
+            "qty": 1,
+            "total": 1.29
+          },
+          {
+            "name": "Whole milk 1L",
+            "qty": 1,
+            "total": 1.45
+          },
+          {
+            "name": "Pasta 500g",
+            "qty": 1,
+            "total": 0.99
+          },
+          {
+            "name": "Coffee beans 250g",
+            "qty": 1,
+            "total": 5.2
+          },
+          {
+            "name": "Olive oil 500ml",
+            "qty": 1,
+            "total": 6.49
+          }
+        ],
+        "subtotal": 19.31,
+        "discount": null,
+        "tax": 1.93,
+        "total": null,
+        "normalizations": [
+          "qty for 'Pasta 500g' was '500g'; assumed 1",
+          "qty for 'Coffee beans 250g' was '250g'; assumed 1",
+          "qty for 'Olive oil 500ml' was '500ml'; assumed 1"
+        ]
+      },
+      "problems": [
+        "total missing"
+      ]
+    },
+    {
+      "step": "2-reread-enhanced",
+      "prompt": "This is an enhanced copy of a receipt photo. Read it carefully line by line. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if a value is not visible or cut off). qty is the number of units bought, not a size printed in the product name. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"FRESHBASKET\",\n    \"date\": \"2026-01-19\",\n    \"items\": [\n        {\"name\": \"Free-range eggs\", \"qty\": \"10\", \"total\": \"3.89\"},\n        {\"name\": \"Bananas 1kg\", \"qty\": \"1\", \"total\": \"1.29\"},\n        {\"name\": \"Whole milk 1L\", \"qty\": \"1\", \"total\": \"1.45\"},\n        {\"name\": \"Pasta 500g\", \"qty\": \"1\", \"total\": \"0.99\"},\n        {\"name\": \"Coffee beans 250g\", \"qty\": \"1\", \"total\": \"5.20\"},\n        {\"name\": \"Olive oil 500ml\", \"qty\": \"1\", \"total\": \"6.49\"}\n    ],\n    \"subtotal\": \"19.31\",\n    \"discount\": null,\n    \"tax\": \"1.93\",\n    \"total\": null\n}",
+      "seconds": 78.42,
+      "parsed": {
+        "merchant": "FRESHBASKET",
+        "date": "2026-01-19",
+        "items": [
+          {
+            "name": "Free-range eggs",
+            "qty": 10,
+            "total": 3.89
+          },
+          {
+            "name": "Bananas 1kg",
+            "qty": 1,
+            "total": 1.29
+          },
+          {
+            "name": "Whole milk 1L",
+            "qty": 1,
+            "total": 1.45
+          },
+          {
+            "name": "Pasta 500g",
+            "qty": 1,
+            "total": 0.99
+          },
+          {
+            "name": "Coffee beans 250g",
+            "qty": 1,
+            "total": 5.2
+          },
+          {
+            "name": "Olive oil 500ml",
+            "qty": 1,
+            "total": 6.49
+          }
+        ],
+        "subtotal": 19.31,
+        "discount": null,
+        "tax": 1.93,
+        "total": null,
+        "normalizations": []
+      },
+      "problems": [
+        "total missing"
+      ]
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "no",
+      "seconds": 5.81,
+      "parsed": {
+        "total_visible": false
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 172.67
+}

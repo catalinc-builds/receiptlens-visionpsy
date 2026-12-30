@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "r01",
+    "condition": "clean",
+    "image": "images/r01_clean.png",
+    "expected": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-03-03",
+      "items": [
+        {
+          "name": "Pasta 500g",
+          "qty": 1,
+          "total": 0.99
+        },
+        {
+          "name": "Orange juice 1L",
+          "qty": 3,
+          "total": 6.3
+        },
+        {
+          "name": "Coffee beans 250g",
+          "qty": 2,
+          "total": 10.4
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 3,
+          "total": 7.35
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        }
+      ],
+      "subtotal": 26.33,
+      "discount": 0.0,
+      "tax": 1.32,
+      "total": 27.65,
+      "total_printed": 27.65,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"CORNER GROCER\",\n    \"date\": \"2026-03-03\",\n    \"items\": [\n        {\n            \"name\": \"Pasta\",\n            \"qty\": \"500g\",\n            \"total\": \"0.99\"\n        },\n        {\n            \"name\": \"Orange juice\",\n            \"qty\": \"3\",\n            \"total\": \"6.30\"\n        },\n        {\n            \"name\": \"Coffee beans\",\n            \"qty\": \"2\",\n            \"total\": \"10.40\"\n        },\n        {\n            \"name\": \"Butter\",\n            \"qty\": \"3\",\n            \"total\": \"7.35\"\n        },\n        {\n            \"name\": \"Bananas\",\n            \"qty\": \"1kg\",\n            \"total\": \"1.29\"\n        }\n    ],\n    \"subtotal\": \"26.33\",\n    \"discount\": null,\n    \"tax\": \"1.32\",\n    \"total\": \"27.65\"\n}",
+    "raw_parsed": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-03-03",
+      "items": [
+        {
+          "name": "Pasta",
+          "qty": 1,
+          "total": 0.99
+        },
+        {
+          "name": "Orange juice",
+          "qty": 3,
+          "total": 6.3
+        },
+        {
+          "name": "Coffee beans",
+          "qty": 2,
+          "total": 10.4
+        },
+        {
+          "name": "Butter",
+          "qty": 3,
+          "total": 7.35
+        },
+        {
+          "name": "Bananas",
+          "qty": 1,
+          "total": 1.29
+        }
+      ],
+      "subtotal": 26.33,
+      "discount": null,
+      "tax": 1.32,
+      "total": 27.65,
+      "normalizations": [
+        "qty for 'Pasta' was '500g'; assumed 1",
+        "qty for 'Bananas' was '1kg'; assumed 1"
+      ]
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-03-03",
+      "items": [
+        {
+          "name": "Pasta",
+          "qty": 1,
+          "total": 0.99
+        },
+        {
+          "name": "Orange juice",
+          "qty": 3,
+          "total": 6.3
+        },
+        {
+          "name": "Coffee beans",
+          "qty": 2,
+          "total": 10.4
+        },
+        {
+          "name": "Butter",
+          "qty": 3,
+          "total": 7.35
+        },
+        {
+          "name": "Bananas",
+          "qty": 1,
+          "total": 1.29
+        }
+      ],
+      "subtotal": 26.33,
+      "discount": null,
+      "tax": 1.32,
+      "total": 27.65,
+      "normalizations": [
+        "qty for 'Pasta' was '500g'; assumed 1",
+        "qty for 'Bananas' was '1kg'; assumed 1"
+      ]
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "qty for 'Pasta' was '500g'; assumed 1",
+      "qty for 'Bananas' was '1kg'; assumed 1"
+    ],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 95.59
+  },
+  {
+    "id": "r02",
+    "condition": "clean",
+    "image": "images/r02_clean.png",
+    "expected": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-11-26",
+      "items": [
+        {
+          "name": "Cheesecake slice",
+          "qty": 1,
+          "total": 4.5
+        },
+        {
+          "name": "Flat white",
+          "qty": 1,
+          "total": 3.6
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 2,
+          "total": 13.6
+        },
+        {
+          "name": "Blueberry muffin",
+          "qty": 1,
+          "total": 2.9
+        }
+      ],
+      "subtotal": 24.6,
+      "discount": 0.0,
+      "tax": 2.46,
+      "total": 27.06,
+      "total_printed": 27.06,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"THE DAILY GRIND\",\n    \"date\": \"2026-11-26\",\n    \"items\": [\n        {\"name\": \"Cheesecake slice\", \"qty\": \"1\", \"total\": \"4.50\"},\n        {\"name\": \"Flat white\", \"qty\": \"1\", \"total\": \"3.60\"},\n        {\"name\": \"2 x Avocado toast\", \"qty\": \"2\", \"total\": \"13.60\"},\n        {\"name\": \"Blueberry muffin\", \"qty\": \"1\", \"total\": \"2.90\"}\n    ],\n    \"subtotal\": \"24.60\",\n    \"discount\": null,\n    \"tax\": \"2.46\",\n    \"total\": \"27.06\"\n}",
+    "raw_parsed": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-11-26",
+      "items": [
+        {
+          "name": "Cheesecake slice",
+          "qty": 1,
+          "total": 4.5
+        },
+        {
+          "name": "Flat white",
+          "qty": 1,
+          "total": 3.6
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 2,
+          "total": 13.6
+        },
+        {
+          "name": "Blueberry muffin",
+          "qty": 1,
+          "total": 2.9
+        }
+      ],
+      "subtotal": 24.6,
+      "discount": null,
+      "tax": 2.46,
+      "total": 27.06,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-11-26",
+      "items": [
+        {
+          "name": "Cheesecake slice",
+          "qty": 1,
+          "total": 4.5
+        },
+        {
+          "name": "Flat white",
+          "qty": 1,
+          "total": 3.6
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 2,
+          "total": 13.6
+        },
+        {
+          "name": "Blueberry muffin",
+          "qty": 1,
+          "total": 2.9
+        }
+      ],
+      "subtotal": 24.6,
+      "discount": null,
+      "tax": 2.46,
+      "total": 27.06,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 50.88
+  },
+  {
+    "id": "r03",
+    "condition": "clean",
+    "image": "images/r03_clean.png",
+    "expected": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-11-20",
+      "items": [
+        {
+          "name": "LED bulb E27 9W",
+          "qty": 1,
+          "total": 3.49
+        },
+        {
+          "name": "Duct tape 10m",
+          "qty": 1,
+          "total": 4.25
+        },
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        },
+        {
+          "name": "Paint brush 50mm",
+          "qty": 1,
+          "total": 3.1
+        },
+        {
+          "name": "Wall plugs 100pk",
+          "qty": 3,
+          "total": 8.4
+        },
+        {
+          "name": "Wood screws 4x40 50pk",
+          "qty": 1,
+          "total": 4.99
+        }
+      ],
+      "subtotal": 26.58,
+      "discount": 2.66,
+      "tax": 2.39,
+      "total": 26.31,
+      "total_printed": 26.31,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"BOLT & BOARD HARDWARE\",\n    \"date\": \"2026-11-20\",\n    \"items\": [\n        {\"name\": \"LED bulb E27 9W\", \"qty\": \"1\", \"total\": \"3.49\"},\n        {\"name\": \"Duct tape 10m\", \"qty\": \"1\", \"total\": \"4.25\"},\n        {\"name\": \"Masking tape\", \"qty\": \"1\", \"total\": \"2.35\"},\n        {\"name\": \"Paint brush 50mm\", \"qty\": \"1\", \"total\": \"3.10\"},\n        {\"name\": \"3 x Wall plugs 100pk\", \"qty\": \"3\", \"total\": \"8.40\"},\n        {\"name\": \"Wood screws 4x40 50pk\", \"qty\": \"4\", \"total\": \"4.99\"}\n    ],\n    \"subtotal\": \"26.58\",\n    \"discount\": \"-2.66\",\n    \"tax\": \"2.39\",\n    \"total\": \"26.31\"\n}",
+    "raw_parsed": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-11-20",
+      "items": [
+        {
+          "name": "LED bulb E27 9W",
+          "qty": 1,
+          "total": 3.49
+        },
+        {
+          "name": "Duct tape 10m",
+          "qty": 1,
+          "total": 4.25
+        },
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        },
+        {
+          "name": "Paint brush 50mm",
+          "qty": 1,
+          "total": 3.1
+        },
+        {
+          "name": "Wall plugs 100pk",
+          "qty": 3,
+          "total": 8.4
+        },
+        {
+          "name": "Wood screws 4x40 50pk",
+          "qty": 4,
+          "total": 4.99
+        }
+      ],
+      "subtotal": 26.58,
+      "discount": 2.66,
+      "tax": 2.39,
+      "total": 26.31,
+      "normalizations": [
+        "discount written as a negative number; stored as a positive amount"
+      ]
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-11-20",
+      "items": [
+        {
+          "name": "LED bulb E27 9W",
+          "qty": 1,
+          "total": 3.49
+        },
+        {
+          "name": "Duct tape 10m",
+          "qty": 1,
+          "total": 4.25
+        },
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        },
+        {
+          "name": "Paint brush 50mm",
+          "qty": 1,
+          "total": 3.1
+        },
+        {
+          "name": "Wall plugs 100pk",
+          "qty": 3,
+          "total": 8.4
+        },
+        {
+          "name": "Wood screws 4x40 50pk",
+          "qty": 4,
+          "total": 4.99
+        }
+      ],
+      "subtotal": 26.58,
+      "discount": 2.66,
+      "tax": 2.39,
+      "total": 26.31,
+      "normalizations": [
+        "discount written as a negative number; stored as a positive amount"
+      ]
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "discount written as a negative number; stored as a positive amount"
+    ],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 95.34
+  },
+  {
+    "id": "r04",
+    "condition": "clean",
+    "image": "images/r04_clean.png",
+    "expected": {
+      "merchant": "WELLSPRING PHARMACY",
+      "date": "2026-07-25",
+      "items": [
+        {
+          "name": "Vitamin C 1000mg",
+          "qty": 1,
+          "total": 6.99
+        },
+        {
+          "name": "Tissues 3pk",
+          "qty": 1,
+          "total": 1.89
+        },
+        {
+          "name": "Plasters 20pk",
+          "qty": 1,
+          "total": 2.49
+        },
+        {
+          "name": "Toothpaste",
+          "qty": 2,
+          "total": 4.3
+        }
+      ],
+      "subtotal": 15.67,
+      "discount": 0.0,
+      "tax": 1.57,
+      "total": 17.24,
+      "total_printed": 17.24,
+      "currency": "EUR"
+    },
+    "raw_answer": "{\n    \"merchant\": \"WELLSPRING PHARMACY\",\n    \"date\": \"2026-07-25\",\n    \"items\": [\n        {\"name\": \"Vitamin C\", \"qty\": \"1\", \"total\": \"6.99\"},\n        {\"name\": \"Tissues\", \"qty\": \"3pk\", \"total\": \"1.89\"},\n        {\"name\": \"Plasters\", \"qty\": \"20pk\", \"total\": \"2.49\"},\n        {\"name\": \"Toothpaste\", \"qty\": \"2\", \"total\": \"4.30\"}\n    ],\n    \"subtotal\": \"15.67\",\n    \"discount\": null,\n    \"tax\": \"1.57\",\n    \"total\": \"17.24\"\n}",
+    "raw_parsed": {
+      "merchant": "WELLSPRING PHARMACY",
+      "date": "2026-07-25",
+      "items": [
+        {
+          "name": "Vitamin C",
+          "qty": 1,
+          "total": 6.99
+        },
+        {
+          "name": "Tissues",
+          "qty": 1,
+          "total": 1.89
+        },
+        {
+          "name": "Plasters",
+          "qty": 1,
+          "total": 2.49
+        },
+        {
+          "name": "Toothpaste",
+          "qty": 2,
+          "total": 4.3
+        }
+      ],
+      "subtotal": 15.67,
+      "discount": null,
+      "tax": 1.57,
+      "total": 17.24,
+      "normalizations": [
+        "qty for 'Tissues' was '3pk'; assumed 1",
+        "qty for 'Plasters' was '20pk'; assumed 1"
+      ]
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "WELLSPRING PHARMACY",
+      "date": "2026-07-25",
+      "items": [
+        {
+          "name": "Vitamin C",
+          "qty": 1,
+          "total": 6.99
+        },
+        {
+          "name": "Tissues",
+          "qty": 1,
+          "total": 1.89
+        },
+        {
+          "name": "Plasters",
+          "qty": 1,
+          "total": 2.49
+        },
+        {
+          "name": "Toothpaste",
+          "qty": 2,
+          "total": 4.3
+        }
+      ],
+      "subtotal": 15.67,
+      "discount": null,
+      "tax": 1.57,
+      "total": 17.24,
+      "normalizations": [
+        "qty for 'Tissues' was '3pk'; assumed 1",
+        "qty for 'Plasters' was '20pk'; assumed 1"
+      ]
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "qty for 'Tissues' was '3pk'; assumed 1",
+      "qty for 'Plasters' was '20pk'; assumed 1"
+    ],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 46.55
+  },
+  {
+    "id": "r05",
+    "condition": "clean",
+    "image": "images/r05_clean.png",
+    "expected": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-04-28",
+      "items": [
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 1,
+          "total": 1.45
+        },
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Rice 1kg",
+          "qty": 1,
+          "total": 1.85
+        },
+        {
+          "name": "Free-range eggs 10",
+          "qty": 1,
+          "total": 3.89
+        },
+        {
+          "name": "Sourdough bread",
+          "qty": 2,
+          "total": 4.6
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 1,
+          "total": 2.45
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        }
+      ],
+      "subtotal": 24.12,
+      "discount": 0.0,
+      "tax": 4.58,
+      "total": 28.7,
+      "total_printed": 28.7,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"CORNER GROCER\",\n    \"date\": \"2026-04-28\",\n    \"items\": [\n        {\"name\": \"Bananas 1kg\", \"qty\": \"1\", \"total\": \"1.29\"},\n        {\"name\": \"Whole milk 1L\", \"qty\": \"1\", \"total\": \"1.45\"},\n        {\"name\": \"Orange juice 1L\", \"qty\": \"1\", \"total\": \"2.10\"},\n        {\"name\": \"Rice 1kg\", \"qty\": \"1\", \"total\": \"1.85\"},\n        {\"name\": \"Free-range eggs 10\", \"qty\": \"10\", \"total\": \"3.89\"},\n        {\"name\": \"2 x Sourdough bread\", \"qty\": \"2\", \"total\": \"4.60\"},\n        {\"name\": \"Butter 250g\", \"qty\": \"1\", \"total\": \"2.45\"},\n        {\"name\": \"Olive oil 500ml\", \"qty\": \"1\", \"total\": \"6.49\"}\n    ],\n    \"subtotal\": \"24.12\",\n    \"discount\": null,\n    \"tax\": \"4.58\",\n    \"total\": \"28.70\"\n}",
+    "raw_parsed": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-04-28",
+      "items": [
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 1,
+          "total": 1.45
+        },
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Rice 1kg",
+          "qty": 1,
+          "total": 1.85
+        },
+        {
+          "name": "Free-range eggs 10",
+          "qty": 10,
+          "total": 3.89
+        },
+        {
+          "name": "Sourdough bread",
+          "qty": 2,
+          "total": 4.6
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 1,
+          "total": 2.45
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        }
+      ],
+      "subtotal": 24.12,
+      "discount": null,
+      "tax": 4.58,
+      "total": 28.7,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-04-28",
+      "items": [
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 1,
+          "total": 1.45
+        },
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Rice 1kg",
+          "qty": 1,
+          "total": 1.85
+        },
+        {
+          "name": "Free-range eggs 10",
+          "qty": 10,
+          "total": 3.89
+        },
+        {
+          "name": "Sourdough bread",
+          "qty": 2,
+          "total": 4.6
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 1,
+          "total": 2.45
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        }
+      ],
+      "subtotal": 24.12,
+      "discount": null,
+      "tax": 4.58,
+      "total": 28.7,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 154.89
+  },
+  {
+    "id": "r06",
+    "condition": "photo",
+    "image": "images/r06_photo.png",
+    "expected": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-04-21",
+      "items": [
+        {
+          "name": "Avocado toast",
+          "qty": 1,
+          "total": 6.8
+        },
+        {
+          "name": "Croissant",
+          "qty": 2,
+          "total": 5.0
+        },
+        {
+          "name": "Iced latte",
+          "qty": 1,
+          "total": 3.9
+        }
+      ],
+      "subtotal": 15.7,
+      "discount": 0.0,
+      "tax": 2.98,
+      "total": 18.68,
+      "total_printed": 18.68,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"THE DAILY GRIND\",\n    \"date\": \"2026-04-21\",\n    \"items\": [\n        {\n            \"name\": \"Avocado toast\",\n            \"qty\": 1,\n            \"total\": \"6.80\"\n        },\n        {\n            \"name\": \"2 x Croissant\",\n            \"qty\": 2,\n            \"total\": \"10.00\"\n        },\n        {\n            \"name\": \"Iced latte\",\n            \"qty\": 1,\n            \"total\": \"3.90\"\n        }\n    ],\n    \"subtotal\": \"15.70\",\n    \"discount\": null,\n    \"tax\": \"2.98\",\n    \"total\": \"18.68\"\n}",
+    "raw_parsed": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-04-21",
+      "items": [
+        {
+          "name": "Avocado toast",
+          "qty": 1,
+          "total": 6.8
+        },
+        {
+          "name": "Croissant",
+          "qty": 2,
+          "total": 10.0
+        },
+        {
+          "name": "Iced latte",
+          "qty": 1,
+          "total": 3.9
+        }
+      ],
+      "subtotal": 15.7,
+      "discount": null,
+      "tax": 2.98,
+      "total": 18.68,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": false,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": false
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 2",
+    "final_record": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-04-21",
+      "items": [
+        {
+          "name": "Avocado toast",
+          "qty": 1,
+          "total": 6.8
+        },
+        {
+          "name": "Croissant",
+          "qty": 2,
+          "total": 5.0
+        },
+        {
+          "name": "Iced latte",
+          "qty": 1,
+          "total": 3.9
+        }
+      ],
+      "subtotal": 15.7,
+      "discount": null,
+      "tax": 2.98,
+      "total": 18.68,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "first answer failed the arithmetic/completeness checks; used the enhanced re-read"
+    ],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 2,
+    "seconds": 141.07
+  },
+  {
+    "id": "r07",
+    "condition": "rotate",
+    "image": "images/r07_rotate.png",
+    "expected": {
+      "merchant": "FRESHBASKET",
+      "date": "2026-07-09",
+      "items": [
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Tomatoes 500g",
+          "qty": 3,
+          "total": 4.95
+        },
+        {
+          "name": "Cheddar 200g",
+          "qty": 1,
+          "total": 2.75
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 1,
+          "total": 2.45
+        }
+      ],
+      "subtotal": 18.74,
+      "discount": 0.0,
+      "tax": 1.5,
+      "total": 20.24,
+      "total_printed": 20.24,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"FRESHBASKET\",\n    \"date\": \"2026-07-09\",\n    \"items\": [\n        {\"name\": \"Orange juice 1L\", \"qty\": \"1\", \"total\": \"2.10\"},\n        {\"name\": \"3 x Tomatoes 500g\", \"qty\": \"3\", \"total\": \"4.95\"},\n        {\"name\": \"Cheddar 200g\", \"qty\": \"1\", \"total\": \"2.75\"},\n        {\"name\": \"Olive oil 500ml\", \"qty\": \"1\", \"total\": \"6.49\"},\n        {\"name\": \"Butter 250g\", \"qty\": \"1\", \"total\": \"2.45\"}\n    ],\n    \"subtotal\": \"18.74\",\n    \"discount\": \"0.00\",\n    \"tax\": \"1.50\",\n    \"total\": \"20.24\"\n}",
+    "raw_parsed": {
+      "merchant": "FRESHBASKET",
+      "date": "2026-07-09",
+      "items": [
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Tomatoes 500g",
+          "qty": 3,
+          "total": 4.95
+        },
+        {
+          "name": "Cheddar 200g",
+          "qty": 1,
+          "total": 2.75
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 1,
+          "total": 2.45
+        }
+      ],
+      "subtotal": 18.74,
+      "discount": 0.0,
+      "tax": 1.5,
+      "total": 20.24,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "FRESHBASKET",
+      "date": "2026-07-09",
+      "items": [
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Tomatoes 500g",
+          "qty": 3,
+          "total": 4.95
+        },
+        {
+          "name": "Cheddar 200g",
+          "qty": 1,
+          "total": 2.75
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        },
+        {
+          "name": "Butter 250g",
+          "qty": 1,
+          "total": 2.45
+        }
+      ],
+      "subtotal": 18.74,
+      "discount": 0.0,
+      "tax": 1.5,
+      "total": 20.24,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 63.99
+  },
+  {
+    "id": "r08",
+    "condition": "faded",
+    "image": "images/r08_faded.png",
+    "expected": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-04-09",
+      "items": [
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        },
+        {
+          "name": "Wood screws 4x40 50pk",
+          "qty": 2,
+          "total": 9.98
+        },
+        {
+          "name": "Sandpaper P120",
+          "qty": 2,
+          "total": 2.4
+        },
+        {
+          "name": "LED bulb E27 9W",
+          "qty": 1,
+          "total": 3.49
+        },
+        {
+          "name": "Wall plugs 100pk",
+          "qty": 2,
+          "total": 5.6
+        }
+      ],
+      "subtotal": 23.82,
+      "discount": 0.0,
+      "tax": 2.38,
+      "total": 26.2,
+      "total_printed": 26.2,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"BOLT & BOARD HARDWARE\",\n    \"date\": \"2026-04-09\",\n    \"items\": [\n        {\n            \"name\": \"Masking tape\",\n            \"qty\": 1,\n            \"total\": \"2.35\"\n        },\n        {\n            \"name\": \"2 x Wood screws 4x40 50pk\",\n            \"qty\": 2,\n            \"total\": \"9.98\"\n        },\n        {\n            \"name\": \"2 x Sandpaper P120\",\n            \"qty\": 2,\n            \"total\": \"4.80\"\n        },\n        {\n            \"name\": \"LED bulb E27 9W\",\n            \"qty\": 1,\n            \"total\": \"3.49\"\n        },\n        {\n            \"name\": \"2 x Wall plugs 100pk\",\n            \"qty\": 2,\n            \"total\": \"5.60\"\n        }\n    ],\n    \"subtotal\": \"23.82\",\n    \"discount\": null,\n    \"tax\": \"2.38\",\n    \"total\": \"26.20\"\n}",
+    "raw_parsed": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-04-09",
+      "items": [
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        },
+        {
+          "name": "Wood screws 4x40 50pk",
+          "qty": 2,
+          "total": 9.98
+        },
+        {
+          "name": "Sandpaper P120",
+          "qty": 2,
+          "total": 4.8
+        },
+        {
+          "name": "LED bulb E27 9W",
+          "qty": 1,
+          "total": 3.49
+        },
+        {
+          "name": "Wall plugs 100pk",
+          "qty": 2,
+          "total": 5.6
+        }
+      ],
+      "subtotal": 23.82,
+      "discount": null,
+      "tax": 2.38,
+      "total": 26.2,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": false,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": false
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 2",
+    "final_record": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-04-09",
+      "items": [
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        },
+        {
+          "name": "Wood screws",
+          "qty": 2,
+          "total": 9.98
+        },
+        {
+          "name": "Sandpaper P120",
+          "qty": 2,
+          "total": 2.4
+        },
+        {
+          "name": "LED bulb E27 9W",
+          "qty": 1,
+          "total": 3.49
+        },
+        {
+          "name": "Wall plugs",
+          "qty": 2,
+          "total": 5.6
+        }
+      ],
+      "subtotal": 23.82,
+      "discount": null,
+      "tax": 2.38,
+      "total": 26.2,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "first answer failed the arithmetic/completeness checks; used the enhanced re-read"
+    ],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 2,
+    "seconds": 173.7
+  },
+  {
+    "id": "r09",
+    "condition": "blur",
+    "image": "images/r09_blur.png",
+    "expected": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-06-09",
+      "items": [
+        {
+          "name": "Rice 1kg",
+          "qty": 1,
+          "total": 1.85
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 3,
+          "total": 4.35
+        },
+        {
+          "name": "Orange juice 1L",
+          "qty": 1,
+          "total": 2.1
+        },
+        {
+          "name": "Sourdough bread",
+          "qty": 3,
+          "total": 6.9
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Pasta 500g",
+          "qty": 3,
+          "total": 2.97
+        }
+      ],
+      "subtotal": 19.46,
+      "discount": 0.0,
+      "tax": 1.95,
+      "total": 21.41,
+      "total_printed": 21.41,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"CORNER GROCER\",\n    \"date\": \"2026-06-09\",\n    \"items\": [\n        {\n            \"name\": \"Rice 1kg\",\n            \"qty\": 1,\n            \"total\": \"1.85\"\n        },\n        {\n            \"name\": \"3 x Whole milk IL\",\n            \"qty\": 3,\n            \"total\": \"4.35\"\n        },\n        {\n            \"name\": \"Orange juice IL\",\n            \"qty\": 3,\n            \"total\": \"2.10\"\n        },\n        {\n            \"name\": \"Sourdough bread\",\n            \"qty\": 3,\n            \"total\": \"6.90\"\n        },\n        {\n            \"name\": \"Bananas 1kg\",\n            \"qty\": 3,\n            \"total\": \"1.29\"\n        },\n        {\n            \"name\": \"Pasta 500g\",\n            \"qty\": 3,\n            \"total\": \"2.97\"\n        }\n    ],\n    \"subtotal\": \"19.46\",\n    \"discount\": null,\n    \"tax\": \"1.95\",\n    \"total\": \"21.41\"\n}",
+    "raw_parsed": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-06-09",
+      "items": [
+        {
+          "name": "Rice 1kg",
+          "qty": 1,
+          "total": 1.85
+        },
+        {
+          "name": "Whole milk IL",
+          "qty": 3,
+          "total": 4.35
+        },
+        {
+          "name": "Orange juice IL",
+          "qty": 3,
+          "total": 2.1
+        },
+        {
+          "name": "Sourdough bread",
+          "qty": 3,
+          "total": 6.9
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 3,
+          "total": 1.29
+        },
+        {
+          "name": "Pasta 500g",
+          "qty": 3,
+          "total": 2.97
+        }
+      ],
+      "subtotal": 19.46,
+      "discount": null,
+      "tax": 1.95,
+      "total": 21.41,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "CORNER GROCER",
+      "date": "2026-06-09",
+      "items": [
+        {
+          "name": "Rice 1kg",
+          "qty": 1,
+          "total": 1.85
+        },
+        {
+          "name": "Whole milk IL",
+          "qty": 3,
+          "total": 4.35
+        },
+        {
+          "name": "Orange juice IL",
+          "qty": 3,
+          "total": 2.1
+        },
+        {
+          "name": "Sourdough bread",
+          "qty": 3,
+          "total": 6.9
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 3,
+          "total": 1.29
+        },
+        {
+          "name": "Pasta 500g",
+          "qty": 3,
+          "total": 2.97
+        }
+      ],
+      "subtotal": 19.46,
+      "discount": null,
+      "tax": 1.95,
+      "total": 21.41,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 96.81
+  },
+  {
+    "id": "r10",
+    "condition": "heavy_blur",
+    "image": "images/r10_heavy_blur.png",
+    "expected": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-08-19",
+      "items": [
+        {
+          "name": "Flat white",
+          "qty": 3,
+          "total": 10.8
+        },
+        {
+          "name": "Cheesecake slice",
+          "qty": 1,
+          "total": 4.5
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 1,
+          "total": 6.8
+        },
+        {
+          "name": "Espresso",
+          "qty": 2,
+          "total": 4.4
+        },
+        {
+          "name": "Iced latte",
+          "qty": 2,
+          "total": 7.8
+        }
+      ],
+      "subtotal": 34.3,
+      "discount": 0.0,
+      "tax": 1.72,
+      "total": 36.02,
+      "total_printed": 36.02,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"7 Merbour Walk\",\n    \"date\": \"2020-06-29\",\n    \"items\": [\n        {\n            \"name\": \"3 x Flat white\",\n            \"qty\": \"3\",\n            \"total\": \"96.00\"\n        },\n        {\n            \"name\": \"Caramelized sugar\",\n            \"qty\": \"1\",\n            \"total\": \"4.50\"\n        },\n        {\n            \"name\": \"Raccade treat\",\n            \"qty\": \"1\",\n            \"total\": \"6.00\"\n        },\n        {\n            \"name\": \"2 x Espresso\",\n            \"qty\": \"2\",\n            \"total\": \"8.00\"\n        },\n        {\n            \"name\": \"2 x Local latte\",\n            \"qty\": \"2\",\n            \"total\": \"14.00\"\n        }\n    ],\n    \"subtotal\": \"146.00\",\n    \"discount\": \"0.00\",\n    \"tax\": \"1.72\",\n    \"total\": \"147.72\"\n}",
+    "raw_parsed": {
+      "merchant": "7 Merbour Walk",
+      "date": "2020-06-29",
+      "items": [
+        {
+          "name": "Flat white",
+          "qty": 3,
+          "total": 96.0
+        },
+        {
+          "name": "Caramelized sugar",
+          "qty": 1,
+          "total": 4.5
+        },
+        {
+          "name": "Raccade treat",
+          "qty": 1,
+          "total": 6.0
+        },
+        {
+          "name": "Espresso",
+          "qty": 2,
+          "total": 8.0
+        },
+        {
+          "name": "Local latte",
+          "qty": 2,
+          "total": 14.0
+        }
+      ],
+      "subtotal": 146.0,
+      "discount": 0.0,
+      "tax": 1.72,
+      "total": 147.72,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": false,
+      "date": false,
+      "items": false,
+      "qty": false,
+      "subtotal": false,
+      "tax": true,
+      "total": false,
+      "all_amounts": false
+    },
+    "status": "NEEDS_REVIEW",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "7 Merbour Walk",
+      "date": "2020-06-29",
+      "items": [
+        {
+          "name": "Flat white",
+          "qty": 3,
+          "total": 96.0
+        },
+        {
+          "name": "Caramelized sugar",
+          "qty": 1,
+          "total": 4.5
+        },
+        {
+          "name": "Raccade treat",
+          "qty": 1,
+          "total": 6.0
+        },
+        {
+          "name": "Espresso",
+          "qty": 2,
+          "total": 8.0
+        },
+        {
+          "name": "Local latte",
+          "qty": 2,
+          "total": 14.0
+        }
+      ],
+      "subtotal": 146.0,
+      "discount": 0.0,
+      "tax": 1.72,
+      "total": 147.72,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": false,
+      "date": false,
+      "items": false,
+      "qty": false,
+      "subtotal": false,
+      "tax": true,
+      "total": false,
+      "all_amounts": false
+    },
+    "corrections": [],
+    "problems": [
+      "line items sum to 128.50 but subtotal reads 146.00"
+    ],
+    "visibility_answer": "yes",
+    "passes": 2,
+    "seconds": 160.22
+  },
+  {
+    "id": "r11",
+    "condition": "lowres",
+    "image": "images/r11_lowres.png",
+    "expected": {
+      "merchant": "WELLSPRING PHARMACY",
+      "date": "2026-10-14",
+      "items": [
+        {
+          "name": "Plasters 20pk",
+          "qty": 2,
+          "total": 4.98
+        },
+        {
+          "name": "Toothpaste",
+          "qty": 1,
+          "total": 2.15
+        },
+        {
+          "name": "Tissues 3pk",
+          "qty": 2,
+          "total": 3.78
+        },
+        {
+          "name": "Hand cream 75ml",
+          "qty": 3,
+          "total": 11.25
+        },
+        {
+          "name": "Saline spray",
+          "qty": 1,
+          "total": 4.6
+        }
+      ],
+      "subtotal": 26.76,
+      "discount": 0.0,
+      "tax": 2.14,
+      "total": 28.9,
+      "total_printed": 28.9,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"WELLSPRING PHARMACY\",\n    \"date\": \"2026-10-14\",\n    \"items\": [\n        {\n            \"name\": \"Plasters\",\n            \"qty\": 2,\n            \"total\": \"4.98\"\n        },\n        {\n            \"name\": \"Toothpaste\",\n            \"qty\": 2,\n            \"total\": \"2.15\"\n        },\n        {\n            \"name\": \"Tissues\",\n            \"qty\": 2,\n            \"total\": \"3.78\"\n        },\n        {\n            \"name\": \"Hand cream\",\n            \"qty\": 3,\n            \"total\": \"11.25\"\n        },\n        {\n            \"name\": \"Saline spray\",\n            \"qty\": 1,\n            \"total\": \"4.60\"\n        }\n    ],\n    \"subtotal\": \"26.76\",\n    \"discount\": null,\n    \"tax\": \"2.14\",\n    \"total\": \"28.90\"\n}",
+    "raw_parsed": {
+      "merchant": "WELLSPRING PHARMACY",
+      "date": "2026-10-14",
+      "items": [
+        {
+          "name": "Plasters",
+          "qty": 2,
+          "total": 4.98
+        },
+        {
+          "name": "Toothpaste",
+          "qty": 2,
+          "total": 2.15
+        },
+        {
+          "name": "Tissues",
+          "qty": 2,
+          "total": 3.78
+        },
+        {
+          "name": "Hand cream",
+          "qty": 3,
+          "total": 11.25
+        },
+        {
+          "name": "Saline spray",
+          "qty": 1,
+          "total": 4.6
+        }
+      ],
+      "subtotal": 26.76,
+      "discount": null,
+      "tax": 2.14,
+      "total": 28.9,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "WELLSPRING PHARMACY",
+      "date": "2026-10-14",
+      "items": [
+        {
+          "name": "Plasters",
+          "qty": 2,
+          "total": 4.98
+        },
+        {
+          "name": "Toothpaste",
+          "qty": 2,
+          "total": 2.15
+        },
+        {
+          "name": "Tissues",
+          "qty": 2,
+          "total": 3.78
+        },
+        {
+          "name": "Hand cream",
+          "qty": 3,
+          "total": 11.25
+        },
+        {
+          "name": "Saline spray",
+          "qty": 1,
+          "total": 4.6
+        }
+      ],
+      "subtotal": 26.76,
+      "discount": null,
+      "tax": 2.14,
+      "total": 28.9,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 94.07
+  },
+  {
+    "id": "r12",
+    "condition": "crop_bottom",
+    "image": "images/r12_crop_bottom.png",
+    "expected": {
+      "merchant": "FRESHBASKET",
+      "date": "2026-01-19",
+      "items": [
+        {
+          "name": "Free-range eggs 10",
+          "qty": 1,
+          "total": 3.89
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 1,
+          "total": 1.45
+        },
+        {
+          "name": "Pasta 500g",
+          "qty": 1,
+          "total": 0.99
+        },
+        {
+          "name": "Coffee beans 250g",
+          "qty": 1,
+          "total": 5.2
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        }
+      ],
+      "subtotal": 19.31,
+      "discount": 0.0,
+      "tax": 1.93,
+      "total": null,
+      "total_printed": 21.24,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"FRESHBASKET\",\n    \"date\": \"2026-01-19\",\n    \"items\": [\n        {\"name\": \"Free-range eggs 10\", \"qty\": \"10\", \"total\": \"3.89\"},\n        {\"name\": \"Bananas 1kg\", \"qty\": \"1\", \"total\": \"1.29\"},\n        {\"name\": \"Whole milk 1L\", \"qty\": \"1\", \"total\": \"1.45\"},\n        {\"name\": \"Pasta 500g\", \"qty\": \"500g\", \"total\": \"0.99\"},\n        {\"name\": \"Coffee beans 250g\", \"qty\": \"250g\", \"total\": \"5.20\"},\n        {\"name\": \"Olive oil 500ml\", \"qty\": \"500ml\", \"total\": \"6.49\"}\n    ],\n    \"subtotal\": \"19.31\",\n    \"discount\": null,\n    \"tax\": \"1.93\",\n    \"total\": null\n}",
+    "raw_parsed": {
+      "merchant": "FRESHBASKET",
+      "date": "2026-01-19",
+      "items": [
+        {
+          "name": "Free-range eggs 10",
+          "qty": 10,
+          "total": 3.89
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 1,
+          "total": 1.45
+        },
+        {
+          "name": "Pasta 500g",
+          "qty": 1,
+          "total": 0.99
+        },
+        {
+          "name": "Coffee beans 250g",
+          "qty": 1,
+          "total": 5.2
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        }
+      ],
+      "subtotal": 19.31,
+      "discount": null,
+      "tax": 1.93,
+      "total": null,
+      "normalizations": [
+        "qty for 'Pasta 500g' was '500g'; assumed 1",
+        "qty for 'Coffee beans 250g' was '250g'; assumed 1",
+        "qty for 'Olive oil 500ml' was '500ml'; assumed 1"
+      ]
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "NEEDS_REVIEW",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "FRESHBASKET",
+      "date": "2026-01-19",
+      "items": [
+        {
+          "name": "Free-range eggs 10",
+          "qty": 10,
+          "total": 3.89
+        },
+        {
+          "name": "Bananas 1kg",
+          "qty": 1,
+          "total": 1.29
+        },
+        {
+          "name": "Whole milk 1L",
+          "qty": 1,
+          "total": 1.45
+        },
+        {
+          "name": "Pasta 500g",
+          "qty": 1,
+          "total": 0.99
+        },
+        {
+          "name": "Coffee beans 250g",
+          "qty": 1,
+          "total": 5.2
+        },
+        {
+          "name": "Olive oil 500ml",
+          "qty": 1,
+          "total": 6.49
+        }
+      ],
+      "subtotal": 19.31,
+      "discount": null,
+      "tax": 1.93,
+      "total": null,
+      "normalizations": [
+        "qty for 'Pasta 500g' was '500g'; assumed 1",
+        "qty for 'Coffee beans 250g' was '250g'; assumed 1",
+        "qty for 'Olive oil 500ml' was '500ml'; assumed 1"
+      ]
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "qty for 'Pasta 500g' was '500g'; assumed 1",
+      "qty for 'Coffee beans 250g' was '250g'; assumed 1",
+      "qty for 'Olive oil 500ml' was '500ml'; assumed 1"
+    ],
+    "problems": [
+      "total missing",
+      "TOTAL line not visible in the image"
+    ],
+    "visibility_answer": "no",
+    "passes": 2,
+    "seconds": 172.67
+  },
+  {
+    "id": "r13",
+    "condition": "crop_bottom",
+    "image": "images/r13_crop_bottom.png",
+    "expected": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-08-01",
+      "items": [
+        {
+          "name": "Blueberry muffin",
+          "qty": 3,
+          "total": 8.7
+        },
+        {
+          "name": "Iced latte",
+          "qty": 1,
+          "total": 3.9
+        },
+        {
+          "name": "Espresso",
+          "qty": 2,
+          "total": 4.4
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 2,
+          "total": 13.6
+        }
+      ],
+      "subtotal": 30.6,
+      "discount": 0.0,
+      "tax": 3.06,
+      "total": null,
+      "total_printed": 33.66,
+      "currency": "$"
+    },
+    "raw_answer": "{\n    \"merchant\": \"THE DAILY GRIND\",\n    \"date\": \"2026-08-01\",\n    \"items\": [\n        {\n            \"name\": \"Blueberry muffin\",\n            \"qty\": 3,\n            \"total\": \"8.70\"\n        },\n        {\n            \"name\": \"Iced latte\",\n            \"qty\": 1,\n            \"total\": \"3.90\"\n        },\n        {\n            \"name\": \"Espresso\",\n            \"qty\": 2,\n            \"total\": \"4.40\"\n        },\n        {\n            \"name\": \"Avocado toast\",\n            \"qty\": 2,\n            \"total\": \"13.60\"\n        }\n    ],\n    \"subtotal\": \"30.60\",\n    \"discount\": null,\n    \"tax\": \"3.06\",\n    \"total\": null\n}",
+    "raw_parsed": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-08-01",
+      "items": [
+        {
+          "name": "Blueberry muffin",
+          "qty": 3,
+          "total": 8.7
+        },
+        {
+          "name": "Iced latte",
+          "qty": 1,
+          "total": 3.9
+        },
+        {
+          "name": "Espresso",
+          "qty": 2,
+          "total": 4.4
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 2,
+          "total": 13.6
+        }
+      ],
+      "subtotal": 30.6,
+      "discount": null,
+      "tax": 3.06,
+      "total": null,
+      "normalizations": []
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "NEEDS_REVIEW",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "THE DAILY GRIND",
+      "date": "2026-08-01",
+      "items": [
+        {
+          "name": "Blueberry muffin",
+          "qty": 3,
+          "total": 8.7
+        },
+        {
+          "name": "Iced latte",
+          "qty": 1,
+          "total": 3.9
+        },
+        {
+          "name": "Espresso",
+          "qty": 2,
+          "total": 4.4
+        },
+        {
+          "name": "Avocado toast",
+          "qty": 2,
+          "total": 13.6
+        }
+      ],
+      "subtotal": 30.6,
+      "discount": null,
+      "tax": 3.06,
+      "total": null,
+      "normalizations": []
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": true,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [],
+    "problems": [
+      "total missing"
+    ],
+    "visibility_answer": "yes",
+    "passes": 2,
+    "seconds": 146.04
+  },
+  {
+    "id": "r14",
+    "condition": "photo",
+    "image": "images/r14_photo.png",
+    "expected": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-08-15",
+      "items": [
+        {
+          "name": "Wall plugs 100pk",
+          "qty": 1,
+          "total": 2.8
+        },
+        {
+          "name": "Sandpaper P120",
+          "qty": 1,
+          "total": 1.2
+        },
+        {
+          "name": "Paint brush 50mm",
+          "qty": 1,
+          "total": 3.1
+        },
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        }
+      ],
+      "subtotal": 9.45,
+      "discount": 0.0,
+      "tax": 0.47,
+      "total": 9.92,
+      "total_printed": 9.92,
+      "currency": "EUR"
+    },
+    "raw_answer": "{\n    \"merchant\": \"BOLT & BOARD HARDWARE\",\n    \"date\": \"2026-08-15\",\n    \"items\": [\n        {\"name\": \"Wall plugs\", \"qty\": \"100pk\", \"total\": \"2.80\"},\n        {\"name\": \"Sandpaper P120\", \"qty\": \"1\", \"total\": \"1.20\"},\n        {\"name\": \"Paint brush\", \"qty\": \"50mm\", \"total\": \"3.10\"},\n        {\"name\": \"Masking tape\", \"qty\": \"1\", \"total\": \"2.35\"}\n    ],\n    \"subtotal\": \"9.45\",\n    \"discount\": \"0.00\",\n    \"tax\": \"0.47\",\n    \"total\": \"9.92\"\n}",
+    "raw_parsed": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-08-15",
+      "items": [
+        {
+          "name": "Wall plugs",
+          "qty": 1,
+          "total": 2.8
+        },
+        {
+          "name": "Sandpaper P120",
+          "qty": 1,
+          "total": 1.2
+        },
+        {
+          "name": "Paint brush",
+          "qty": 1,
+          "total": 3.1
+        },
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        }
+      ],
+      "subtotal": 9.45,
+      "discount": 0.0,
+      "tax": 0.47,
+      "total": 9.92,
+      "normalizations": [
+        "qty for 'Wall plugs' was '100pk'; assumed 1",
+        "qty for 'Paint brush' was '50mm'; assumed 1"
+      ]
+    },
+    "raw_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "status": "ACCEPTED",
+    "chosen": "pass 1",
+    "final_record": {
+      "merchant": "BOLT & BOARD HARDWARE",
+      "date": "2026-08-15",
+      "items": [
+        {
+          "name": "Wall plugs",
+          "qty": 1,
+          "total": 2.8
+        },
+        {
+          "name": "Sandpaper P120",
+          "qty": 1,
+          "total": 1.2
+        },
+        {
+          "name": "Paint brush",
+          "qty": 1,
+          "total": 3.1
+        },
+        {
+          "name": "Masking tape",
+          "qty": 1,
+          "total": 2.35
+        }
+      ],
+      "subtotal": 9.45,
+      "discount": 0.0,
+      "tax": 0.47,
+      "total": 9.92,
+      "normalizations": [
+        "qty for 'Wall plugs' was '100pk'; assumed 1",
+        "qty for 'Paint brush' was '50mm'; assumed 1"
+      ]
+    },
+    "final_score": {
+      "merchant": true,
+      "date": true,
+      "items": true,
+      "qty": false,
+      "subtotal": true,
+      "tax": true,
+      "total": true,
+      "all_amounts": true
+    },
+    "corrections": [
+      "qty for 'Wall plugs' was '100pk'; assumed 1",
+      "qty for 'Paint brush' was '50mm'; assumed 1"
+    ],
+    "problems": [],
+    "visibility_answer": "yes",
+    "passes": 1,
+    "seconds": 89.27
+  }
+]

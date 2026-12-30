@@ -1,0 +1,98 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r04_clean.png",
+  "status": "ACCEPTED",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "WELLSPRING PHARMACY",
+    "date": "2026-07-25",
+    "items": [
+      {
+        "name": "Vitamin C",
+        "qty": 1,
+        "total": 6.99
+      },
+      {
+        "name": "Tissues",
+        "qty": 1,
+        "total": 1.89
+      },
+      {
+        "name": "Plasters",
+        "qty": 1,
+        "total": 2.49
+      },
+      {
+        "name": "Toothpaste",
+        "qty": 2,
+        "total": 4.3
+      }
+    ],
+    "subtotal": 15.67,
+    "discount": null,
+    "tax": 1.57,
+    "total": 17.24,
+    "normalizations": [
+      "qty for 'Tissues' was '3pk'; assumed 1",
+      "qty for 'Plasters' was '20pk'; assumed 1"
+    ]
+  },
+  "problems": [],
+  "corrections": [
+    "qty for 'Tissues' was '3pk'; assumed 1",
+    "qty for 'Plasters' was '20pk'; assumed 1"
+  ],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"WELLSPRING PHARMACY\",\n    \"date\": \"2026-07-25\",\n    \"items\": [\n        {\"name\": \"Vitamin C\", \"qty\": \"1\", \"total\": \"6.99\"},\n        {\"name\": \"Tissues\", \"qty\": \"3pk\", \"total\": \"1.89\"},\n        {\"name\": \"Plasters\", \"qty\": \"20pk\", \"total\": \"2.49\"},\n        {\"name\": \"Toothpaste\", \"qty\": \"2\", \"total\": \"4.30\"}\n    ],\n    \"subtotal\": \"15.67\",\n    \"discount\": null,\n    \"tax\": \"1.57\",\n    \"total\": \"17.24\"\n}",
+      "seconds": 36.86,
+      "parsed": {
+        "merchant": "WELLSPRING PHARMACY",
+        "date": "2026-07-25",
+        "items": [
+          {
+            "name": "Vitamin C",
+            "qty": 1,
+            "total": 6.99
+          },
+          {
+            "name": "Tissues",
+            "qty": 1,
+            "total": 1.89
+          },
+          {
+            "name": "Plasters",
+            "qty": 1,
+            "total": 2.49
+          },
+          {
+            "name": "Toothpaste",
+            "qty": 2,
+            "total": 4.3
+          }
+        ],
+        "subtotal": 15.67,
+        "discount": null,
+        "tax": 1.57,
+        "total": 17.24,
+        "normalizations": [
+          "qty for 'Tissues' was '3pk'; assumed 1",
+          "qty for 'Plasters' was '20pk'; assumed 1"
+        ]
+      },
+      "problems": []
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 9.69,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 46.55
+}

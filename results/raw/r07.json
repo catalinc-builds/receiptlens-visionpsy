@@ -1,0 +1,99 @@
+{
+  "image": "/workspace/crypto-earning/visionpsy/eval/images/r07_rotate.png",
+  "status": "ACCEPTED",
+  "chosen_answer": "pass 1",
+  "record": {
+    "merchant": "FRESHBASKET",
+    "date": "2026-07-09",
+    "items": [
+      {
+        "name": "Orange juice 1L",
+        "qty": 1,
+        "total": 2.1
+      },
+      {
+        "name": "Tomatoes 500g",
+        "qty": 3,
+        "total": 4.95
+      },
+      {
+        "name": "Cheddar 200g",
+        "qty": 1,
+        "total": 2.75
+      },
+      {
+        "name": "Olive oil 500ml",
+        "qty": 1,
+        "total": 6.49
+      },
+      {
+        "name": "Butter 250g",
+        "qty": 1,
+        "total": 2.45
+      }
+    ],
+    "subtotal": 18.74,
+    "discount": 0.0,
+    "tax": 1.5,
+    "total": 20.24,
+    "normalizations": []
+  },
+  "problems": [],
+  "corrections": [],
+  "calls": [
+    {
+      "step": "1-extract",
+      "prompt": "Read this receipt. Return ONLY a JSON object with keys: merchant (string), date (YYYY-MM-DD), items (list of {name, qty, total}), subtotal, discount, tax, total (numbers, use null if not visible). qty is the number of units bought, not a size printed in the product name. total is the line price for all units of that item. Use a dot as decimal separator.",
+      "raw_answer": "{\n    \"merchant\": \"FRESHBASKET\",\n    \"date\": \"2026-07-09\",\n    \"items\": [\n        {\"name\": \"Orange juice 1L\", \"qty\": \"1\", \"total\": \"2.10\"},\n        {\"name\": \"3 x Tomatoes 500g\", \"qty\": \"3\", \"total\": \"4.95\"},\n        {\"name\": \"Cheddar 200g\", \"qty\": \"1\", \"total\": \"2.75\"},\n        {\"name\": \"Olive oil 500ml\", \"qty\": \"1\", \"total\": \"6.49\"},\n        {\"name\": \"Butter 250g\", \"qty\": \"1\", \"total\": \"2.45\"}\n    ],\n    \"subtotal\": \"18.74\",\n    \"discount\": \"0.00\",\n    \"tax\": \"1.50\",\n    \"total\": \"20.24\"\n}",
+      "seconds": 59.3,
+      "parsed": {
+        "merchant": "FRESHBASKET",
+        "date": "2026-07-09",
+        "items": [
+          {
+            "name": "Orange juice 1L",
+            "qty": 1,
+            "total": 2.1
+          },
+          {
+            "name": "Tomatoes 500g",
+            "qty": 3,
+            "total": 4.95
+          },
+          {
+            "name": "Cheddar 200g",
+            "qty": 1,
+            "total": 2.75
+          },
+          {
+            "name": "Olive oil 500ml",
+            "qty": 1,
+            "total": 6.49
+          },
+          {
+            "name": "Butter 250g",
+            "qty": 1,
+            "total": 2.45
+          }
+        ],
+        "subtotal": 18.74,
+        "discount": 0.0,
+        "tax": 1.5,
+        "total": 20.24,
+        "normalizations": []
+      },
+      "problems": []
+    },
+    {
+      "step": "3-total-visible",
+      "prompt": "Look at the bottom part of this receipt. Is a line labelled TOTAL (the final amount to pay) visible together with its amount? Answer with one word: yes or no.",
+      "raw_answer": "yes",
+      "seconds": 4.69,
+      "parsed": {
+        "total_visible": true
+      },
+      "problems": []
+    }
+  ],
+  "seconds": 63.99
+}
