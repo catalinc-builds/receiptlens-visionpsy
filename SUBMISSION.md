@@ -7,8 +7,8 @@ Track: **Everyday apps**
 
 ## Links
 
-- GitHub repository: {{REPO}}
-- Demo video (1:41, captioned MP4, GitHub release asset): {{VIDEO}}
+- GitHub repository: https://github.com/catalinc-builds/receiptlens-visionpsy
+- Demo video (1:41, captioned MP4, GitHub release asset): https://github.com/catalinc-builds/receiptlens-visionpsy/releases/download/v0.1/receiptlens-demo.mp4
 
 ## Form fields
 
@@ -28,11 +28,11 @@ Built for this hackathon: the ReceiptLens agent. It covers the extraction prompt
 
 ### 2. Demo video
 
-{{VIDEO}} (1:41). It shows a clean receipt, a tricky phone-photo receipt where the first read is wrong and the re-read fixes it, a heavily blurred receipt sent to review, and a receipt cut off at the bottom.
+https://github.com/catalinc-builds/receiptlens-visionpsy/releases/download/v0.1/receiptlens-demo.mp4 (1:41). It shows a clean receipt, a tricky phone-photo receipt where the first read is wrong and the re-read fixes it, a heavily blurred receipt sent to review, and a receipt cut off at the bottom.
 
 ### 3. Code
 
-{{REPO}}
+https://github.com/catalinc-builds/receiptlens-visionpsy
 
 - Setup: `./setup.sh`
 - Run: `./run.sh eval/images/r01_clean.png`
@@ -44,7 +44,7 @@ Built for this hackathon: the ReceiptLens agent. It covers the extraction prompt
 
 ### 4. Results
 
-Results file: `RESULTS.md` in the repository ({{REPO}}/blob/main/RESULTS.md). Raw outputs for every receipt are in `results/raw/`.
+Results file: `RESULTS.md` in the repository (https://github.com/catalinc-builds/receiptlens-visionpsy/blob/main/RESULTS.md). Raw outputs for every receipt are in `results/raw/`.
 
 On 14 synthetic receipts, all amounts were correct on 11/14 with raw VisionPsy2 and on 13/14 after the agent's checks and re-read. The agent accepted 11 records, all correct, and sent 3 to review: the heavily blurred receipt and the 2 receipts cut off at the bottom. Quantities are the weak spot: they were correct on 9/14.
 
@@ -54,7 +54,7 @@ VisionPsy2-850M (qvac/VisionPsy2-850M-GGUF, Q8_0 language model plus Q8_0 mmproj
 
 ### Form question: where to find the results
 
-`RESULTS.md` in the repository: {{REPO}}/blob/main/RESULTS.md
+`RESULTS.md` in the repository: https://github.com/catalinc-builds/receiptlens-visionpsy/blob/main/RESULTS.md
 
 ### Form question: one difficult case for Research to improve
 
